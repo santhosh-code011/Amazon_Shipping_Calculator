@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Amazon Shipping Calculator</title>
+    <link rel="stylesheet" href="code.css">
+</head>
+
+<body>
+
+    <section>
+        <p>YouTube Subscribe Button</p>
+
+        <button class="subscribe-button" onclick="subscribe()">
+            Subscribe
+        </button>
+    </section>
+
+    <section>
+        <p>Amazon Shipping Calculator</p>
+
+        <p>Orders under $40 = +$10 shipping.</p>
+        <p>Orders over $40 = FREE shipping.</p>
+
+        <input
+            class="cost-input"
+            type="number"
+            placeholder="Cost of order"
+            onkeydown="handleCostKeydown(event)"
+        >
+
+        <button class="calculate-button" onclick="calculateTotal()">
+            Calculate
+        </button>
+
+        <p class="total-cost"></p>
+
+        <p class="ouput-msg">Rock Paper Scissors</p>
+        <a class="icon" href="../Rock-Paper-Scissors/code.html">Play Rock Paper Scissors</a>
+        <a class="icon" href="../Rock-Paper-Scissors/code.css"></a>
+        <a class="icon" href="../Rock-Paper-Scissors/code.js"></a>
+    </section>
+
+    <script src="code.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+.first {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+body {
+  font-family: Arial;
+  background-color: black;
+  color: white;
+}
+
+.img1 {
+  height: 50px;
+  width: 50px;
+}
+
+.second,
+.third,
+.fourth {
+  background-color: black;
+  height: 100px;
+  width: 100px;
+  border-radius: 50px;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+.second {
+  margin-right: 10px;
+}
+
+.fourth {
+  margin-left: 10px;
+}
+
+.doubt {
+  background-color: white;
+  color: black;
+  padding: 10px 16px;
+  cursor: pointer;
+  border: none;
+  font-size: 15px;
+}
+
+.output-label {
+  margin-top: 30px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.output-text {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
